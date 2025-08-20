@@ -57,7 +57,7 @@ mmx.add(tf.keras.layers.Dense(7, activation=tf.nn.softmax))
   <img src="images/accuracy.jpg" alt="Chat 1" width="200">
   <img src="images/loss.jpg" alt="Chat 2" width="200">
 </p>
-### References
+References
 
 * Md. Mahadi Hasan, Muhammad Usama Islam, Muhammad Jafar Sadeq, *A Deep Neural Network for Multi-class Dry Beans Classification*, ICCIT 2021.
 * [ResearchGate Link](http://researchgate.net/publication/358206966_A_Deep_Neural_Network_for_Multi-class_Dry_Beans_Classification)
